@@ -14,8 +14,16 @@ To measure output voltage w.r.t the displacement of the core on the LVDT kit and
 
 **DIAGRAM:**
 
+![alt text](<EXP 6 a.png>)
+
+
 
 **CIRCUIT DIAGRAM:**
+
+![alt text](<EXP 6 b.png>)
+
+![alt text](<EXP 6 c.png>)
+
 
 
 **PROCEDURE:** 
@@ -28,6 +36,10 @@ To measure output voltage w.r.t the displacement of the core on the LVDT kit and
 
 **OBSERVATION TABLE**
 
+![alt text](<WhatsApp Image 2026-03-16 at 13.37.40.jpeg>)
+
+
+![alt text](<WhatsApp Image 2026-03-16 at 13.37.40 (1).jpeg>)
 
 
 **PRECAUTION:** 
